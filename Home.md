@@ -11,6 +11,8 @@ Application business logic is represented by _class diagram_ shown below.
 ![Class diagram](http://i.imgur.com/Trrut6L.png)
 
 ## Use Case Diagram
+Interaction with system is represented by _use diagram_ shown below.
+![Use case diagram](http://i.imgur.com/gboiOAf.png)
 
 ## Collaborators
 * [Juraj Bielik](https://github.com/Neytus)
