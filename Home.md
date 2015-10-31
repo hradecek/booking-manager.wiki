@@ -8,7 +8,7 @@ Let us imagine a Booking Manager for hotels: every customer can choose desired h
 
 ## Class diagram
 Application business logic is represented by _class diagram _shown below.
-![Class diagram](http://i.imgur.com/FkFxMGc.png)
+![Class diagram](http://i.imgur.com/Trrut6L.png)
 
 ## Use Case Diagram
 
