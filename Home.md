@@ -6,6 +6,12 @@ Booking manager is student's project of the [_Enterprise Java_ course](https://i
 
 Let us imagine a Booking Manager for hotels: every customer can choose desired hotel and a particular room. There is also an information about accommodation price. It should be possible to browse hotels and available rooms. System Administrator should be also able to find customers who have some room reserved in a certain time range.
 
+## Class diagram
+Application business logic is represented by _class diagram _shown below.
+![Class diagram](http://imgur.com/FkFxMGc)
+
+## Use Case Diagram
+
 ## Collaborators
 * [Juraj Bielik](https://github.com/Neytus)
 * [Jana Čecháčková](https://github.com/xcechack)
